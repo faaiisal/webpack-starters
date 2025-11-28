@@ -1,0 +1,13 @@
+// src/styles/custom.scss
+$body-bg: #f9f9f9;
+$body-color: #222222;
+// your custom classes here
+body {
+    background-color: $body-bg;
+    color: $body-color;
+}
+
+.hero-title {
+    font-family: "Poppins", "Roboto Condensed", sans-serif;
+    color: #222222;
+}
